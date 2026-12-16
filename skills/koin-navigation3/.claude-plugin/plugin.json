@@ -1,0 +1,13 @@
+{
+  "name": "koin-navigation3",
+  "description": "Wire Jetpack Navigation 3 into Koin so each feature declares its own screens and saved-state keys in its own Koin module. Also explains why you might not use Koin's koin-compose-navigation3 yet.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Don Okara",
+    "url": "https://github.com/donald-okara"
+  },
+  "homepage": "https://github.com/donald-okara/agent-skills/tree/main/skills/koin-navigation3",
+  "repository": "https://github.com/donald-okara/agent-skills",
+  "license": "MIT",
+  "keywords": ["android", "kotlin", "koin", "navigation3", "compose", "kmp"]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "donald-okara-skills",
+  "description": "Skills for coding agents: Koin + Navigation 3, and more to come.",
+  "owner": {
+    "name": "Don Okara",
+    "url": "https://github.com/donald-okara"
+  },
+  "plugins": [
+    {
+      "name": "koin-navigation3",
+      "source": "./skills/koin-navigation3",
+      "description": "Wire Jetpack Navigation 3 into Koin so each feature declares its own screens and saved-state keys in its own Koin module. Also explains why you might not use Koin's koin-compose-navigation3 yet.",
+      "category": "android",
+      "tags": [
+        "android",
+        "kotlin",
+        "koin",
+        "navigation3",
+        "compose",
+        "kmp"
+      ]
+    }
+  ]
+}
